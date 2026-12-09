@@ -14,11 +14,11 @@
 		"hono": "^5.0.0"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "^1.10.1",
+		"@cloudflare/vitest-plugin": "^1.10.3",
 		"vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
 		"vite-plus": "1.8.0",
 		"vitest": "5.1.2",
-		"wrangler": "^4.169.1"
+		"wrangler": "^4.171.0"
 	},
 	"devEngines": {
 		"runtime": {
