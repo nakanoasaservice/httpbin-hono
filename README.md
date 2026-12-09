@@ -44,7 +44,7 @@ Start the development server:
 pnpm run dev
 ```
 
-The service will be available at `http://localhost:8787` (or the port specified by Wrangler).
+The service will be available at `http://localhost:5173` (or the port printed by `cf dev`).
 
 ## Deployment
 
@@ -63,6 +63,8 @@ For generating/synchronizing types based on your Worker configuration, run:
 ```bash
 pnpm run cf-typegen
 ```
+
+Types are written to `.cloudflare/types/`, which is not committed. `vp check`, `cf dev` and `cf build` regenerate them from `cloudflare.config.ts`.
 
 Routes that use bindings (such as `ASSETS`) pass the `Env` as generics when instantiating `Hono`:
 
