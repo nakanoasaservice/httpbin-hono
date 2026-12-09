@@ -5,7 +5,10 @@
 		"moduleResolution": "Bundler",
 		"strict": true,
 		"skipLibCheck": true,
-		"types": ["./worker-configuration.d.ts", "@cloudflare/vitest-plugin/types"],
+		"types": [
+			"./.cloudflare/types/index.d.ts",
+			"@cloudflare/vitest-plugin/types"
+		],
 		"lib": ["ESNext"],
 
 		"forceConsistentCasingInFileNames": true,

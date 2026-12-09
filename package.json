@@ -3,22 +3,24 @@
 	"license": "ISC",
 	"type": "module",
 	"scripts": {
-		"cf-typegen": "wrangler types",
+		"build": "cf build",
+		"cf-typegen": "cf workers types",
 		"check": "vp check",
 		"check:fix": "vp check --fix",
-		"deploy": "wrangler deploy --minify",
-		"dev": "wrangler dev",
+		"deploy": "cf deploy",
+		"dev": "cf dev",
 		"test": "vp test"
 	},
 	"dependencies": {
 		"hono": "^5.0.0"
 	},
 	"devDependencies": {
+		"@cloudflare/vite-plugin": "^2.0.0",
 		"@cloudflare/vitest-plugin": "^1.10.3",
+		"cf": "^1.0.0",
 		"vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
 		"vite-plus": "1.8.0",
-		"vitest": "5.1.2",
-		"wrangler": "^4.171.0"
+		"vitest": "5.1.2"
 	},
 	"devEngines": {
 		"runtime": {
