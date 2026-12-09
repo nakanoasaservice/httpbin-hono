@@ -61,7 +61,7 @@ cookies.get("/cookies/set/:name/:value", (c) => {
 // set_cookies
 // Original: https://github.com/postmanlabs/httpbin/blob/f8ec666b4d1b654e4ff6aedd356f510dcac09f83/httpbin/core.py#L883
 cookies.get("/cookies/set", (c) => {
-	for (const [name, [value = ""]] of Object.entries(c.req.queries())) {
+	for (const [name, [value = ""] = []] of Object.entries(c.req.queries())) {
 		setCookie(c, name, value, cookieOptions(c));
 	}
 

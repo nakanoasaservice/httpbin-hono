@@ -6,7 +6,9 @@ export const redirects = new Hono();
 /**
  * Convert all keys to lowercase
  */
-function toLowerKeys(q: Record<string, string>): Record<string, string> {
+function toLowerKeys(
+	q: Record<string, string | undefined>,
+): Record<string, string | undefined> {
 	return Object.fromEntries(
 		Object.entries(q).map(([key, value]) => [key.toLowerCase(), value]),
 	);

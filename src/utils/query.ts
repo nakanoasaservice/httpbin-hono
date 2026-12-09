@@ -13,7 +13,7 @@ export function getQueryParamsCaseInsensitive(
 ): Record<string, string> {
 	const params: Record<string, string> = {};
 	for (const [key, value] of Object.entries(c.req.query())) {
-		params[key.toLowerCase()] ??= value;
+		if (value !== undefined) params[key.toLowerCase()] ??= value;
 	}
 	return params;
 }
@@ -23,7 +23,7 @@ export function getQueryParamsCaseInsensitive(
  */
 export function getQueryParams(c: Context): Record<string, string | string[]> {
 	return Object.fromEntries(
-		Object.entries(c.req.queries()).map(([key, values]) => [
+		Object.entries(c.req.queries()).map(([key, values = []]) => [
 			key,
 			values.length === 1 ? (values[0] as string) : values,
 		]),
