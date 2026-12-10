@@ -16,7 +16,7 @@
 	},
 	"devDependencies": {
 		"@cloudflare/vite-plugin": "^2.0.0",
-		"@cloudflare/vitest-plugin": "^1.10.3",
+		"@cloudflare/vitest-plugin": "^1.10.4",
 		"cf": "^1.0.0",
 		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
 		"vite-plus": "1.9.0",
