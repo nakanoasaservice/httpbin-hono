@@ -15,9 +15,9 @@
 		"hono": "^5.0.1"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "^2.0.0",
-		"@cloudflare/vitest-plugin": "^1.10.4",
-		"cf": "^1.0.0",
+		"@cloudflare/vite-plugin": "^2.0.3",
+		"@cloudflare/vitest-plugin": "^1.11.3",
+		"cf": "^1.1.0",
 		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
 		"vite-plus": "1.9.0",
 		"vitest": "5.1.2"
