@@ -64,7 +64,7 @@ For generating/synchronizing types based on your Worker configuration, run:
 pnpm run cf-typegen
 ```
 
-Types are written to `.cloudflare/types/`, which is not committed. `vp check`, `cf dev` and `cf build` regenerate them from `cloudflare.config.ts`.
+Types are written to `.cloudflare/types/`, which is not committed. `cf dev`, `cf build` and `vp run cf-typegen` regenerate them from `cloudflare.config.ts`; run one of them before `vp check` on a fresh checkout.
 
 Routes that use bindings (such as `ASSETS`) pass the `Env` as generics when instantiating `Hono`:
 
