@@ -184,14 +184,14 @@ importers:
         version: 5.0.4
     devDependencies:
       '@cloudflare/vite-plugin':
-        specifier: ^2.2.2
-        version: 2.2.2(@voidzero-dev/vite-plus-core@8.4.4001(esbuild@0.28.2))(workerd@1.20261217.1)
+        specifier: ^2.2.3
+        version: 2.2.3(@voidzero-dev/vite-plus-core@8.4.4001(esbuild@0.28.2))(workerd@1.20261217.1)
       '@cloudflare/vitest-plugin':
         specifier: ^1.13.2
         version: 1.13.2(vitest@5.1.2)
       cf:
-        specifier: ^1.3.0
-        version: 1.3.0
+        specifier: ^1.4.0
+        version: 1.4.0
       vite:
         specifier: npm:@voidzero-dev/vite-plus-core@8.4.4001
         version: '@voidzero-dev/vite-plus-core@8.4.4001(esbuild@0.28.2)'
@@ -237,8 +237,8 @@ packages:
       workerd:
         optional: true
 
-  '@cloudflare/vite-plugin@2.2.2':
-    resolution: {integrity: sha512-f9lgDMK98cJMe5ekeDlIrob2vBCPcKeDwuDnptNtoxOdFFSBLBFbXJCL06UFRrjXZDgnC3xZYatvUBJxj/Gk4g==}
+  '@cloudflare/vite-plugin@2.2.3':
+    resolution: {integrity: sha512-Xys51p6qK30VVwFZXKW5mr0VTYUvWfpsFJ4sOn5VuzULRAWP1MubExcJAUj1s5UDi5duPaFOpvSOTBokqUvKeQ==}
     peerDependencies:
       vite: ^7.0.0 || ^8.0.0
 
@@ -1173,8 +1173,8 @@ packages:
     resolution: {integrity: sha512-Izi8RQcffqCeNVgFigKli1ssklIbpHnCYc6AknXGYoB6grJqyeby7jv12JUQgmTAnIDnbck1uxksT4dzN3PWBA==}
     engines: {node: '>=12'}
 
-  cf@1.3.0:
-    resolution: {integrity: sha512-rY1iTrwsIwTEo2nH1JnOWjlU9+qp1Q/i+7RnfCComYIrRAhuDn4Dbjk8unkejfWyfzfZkVRiy9mWmJyTGhTbfg==}
+  cf@1.4.0:
+    resolution: {integrity: sha512-GTnhtXyZ8DxHu0Gm7Y1sR+Aqu40M8v1ywq1S6VYVAwMq4lx2+Sjqa7r/y89W63IOspZ25RwDqnE0j2/rv0Shxg==}
     engines: {node: '>=22.19.0'}
     hasBin: true
 
@@ -1621,7 +1621,7 @@ snapshots:
     optionalDependencies:
       workerd: 1.20261217.1
 
-  '@cloudflare/vite-plugin@2.2.2(@voidzero-dev/vite-plus-core@8.4.4001(esbuild@0.28.2))(workerd@1.20261217.1)':
+  '@cloudflare/vite-plugin@2.2.3(@voidzero-dev/vite-plus-core@8.4.4001(esbuild@0.28.2))(workerd@1.20261217.1)':
     dependencies:
       '@cloudflare/build-output-utils': 1.0.5
       '@cloudflare/config': 1.3.1
@@ -2213,7 +2213,7 @@ snapshots:
 
   assertion-error@2.0.1: {}
 
-  cf@1.3.0:
+  cf@1.4.0:
     dependencies:
       '@cloudflare/build-output-utils': 1.0.5
       '@cloudflare/config': 1.3.1
