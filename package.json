@@ -18,8 +18,8 @@
 		"@cloudflare/vite-plugin": "^2.2.3",
 		"@cloudflare/vitest-plugin": "^1.13.2",
 		"cf": "^1.4.0",
-		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001",
-		"vite-plus": "1.11.1",
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+		"vite-plus": "1.12.0",
 		"vitest": "5.1.2"
 	},
 	"devEngines": {
